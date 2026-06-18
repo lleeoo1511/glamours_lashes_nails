@@ -1,0 +1,96 @@
+    <!-- Lash Care & Add-ons Section 
+     
+    <section class="product-section">
+      <div class="section-header">
+        <h2>Refills & Add-ons</h2>
+        <div class="header-line"></div>
+      </div>
+      
+      <div class="slider-wrapper">
+  <button class="nav-btn prev">&#10094;</button>
+  <div class="products-grid slider">
+
+        
+        Lash Refill 
+        <div class="product-card" data-category="frame">
+          <div class="product-image">
+            <div class="image-placeholder frame-small">
+              <img class="product-photo" src="" alt="Lash refill sample">
+              <i class="fas fa-frame"></i>
+              <span class="size-badge">Refill</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">2 Week Refill</h3>
+            <p class="product-size">Refresh your existing set</p>
+            <div class="price-tag">
+              <span class="price">&#8377;599</span>
+              <span class="per-unit">per session</span><button class="add-to-cart-btn">Add to Booking</button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Lash Removal --
+        <div class="product-card" data-category="frame">
+          <div class="product-image">
+            <div class="image-placeholder frame-medium">
+              <img class="product-photo" src="" alt="Lash removal sample">
+              <i class="fas fa-frame"></i>
+              <span class="size-badge">Remove</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Safe Lash Removal</h3>
+            <p class="product-size">Professional gentle removal</p>
+            <div class="price-tag">
+              <span class="price">&#8377;299</span>
+              <span class="per-unit">per session</span><button class="add-to-cart-btn">Add to Booking</button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Lash Lift 
+        <div class="product-card" data-category="frame">
+          <div class="product-image">
+            <div class="image-placeholder frame-large">
+              <img class="product-photo" src="" alt="Lash lift sample">
+              <i class="fas fa-frame"></i>
+              <span class="size-badge">Lift</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Lash Lift + Tint</h3>
+            <p class="product-size">Natural curl with darker tint</p>
+            <div class="price-tag">
+              <span class="price">&#8377;899</span>
+              <span class="per-unit">per session</span><button class="add-to-cart-btn">Add to Booking</button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Brow Styling 
+        <div class="product-card" data-category="frame">
+          <div class="product-image">
+            <div class="image-placeholder frame-xlarge">
+              <img class="product-photo" src="" alt="Brow styling sample">
+              <i class="fas fa-frame"></i>
+              <span class="size-badge">Brows</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Brow Shape + Tint</h3>
+            <p class="product-size">Clean shape with soft definition</p>
+            <div class="price-tag">
+              <span class="price">&#8377;499</span>
+              <span class="per-unit">per session</span><button class="add-to-cart-btn">Add to Booking</button>
+
+            </div>
+          </div>
+        </div>
+
+        </div> 
+    
+    -->
